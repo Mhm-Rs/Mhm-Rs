@@ -30,3 +30,5 @@ No activity tracked
 <!--END_SECTION:waka-->
 
 #### :octocat: Github Stats
+
+![My github stats](./profile/stats.svg)
