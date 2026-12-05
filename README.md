@@ -2,39 +2,24 @@
 
 <!-- 🚀 Check out my New Portfolio [islemmaboud.com](https://islemmaboud.com) -->
 
-I'm Raïs Mohaman, a Junior Software Engineer. I spend most of my time coding outstanding projects or learning new technologies.
+I'm Raïs, a Software Engineer. I spend most of my time working my 9-5, but sometimes I lock in and code something on the side or learn a new technology.
 
-📫 Reach me out!
+### 📫 Reach me out!
 
-[![Mail Badge](https://img.shields.io/badge/-Raïs-e74c3c?style=flat&labelColor=e74c3c&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCrdgiCFtOPlbaR882MSLJzQ) [![Linkedin Badge](https://img.shields.io/badge/-Raïs_Mohaman-0e76a8?style=flat&labelColor=0e76a8&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rais-mohaman/)  [![Mail Badge](https://img.shields.io/badge/-mohaman-c0392b?style=flat&labelColor=c0392b&logo=gmail&logoColor=white)](mailto:mohamanrais@gmail.com)
-
-
-### What I currently Do
-
-- 🔭 I’m currently working on : 🚀**Application Tracking Extension**🚀
-- 🖥️ Most used line of code `git push origin develop`
-- 🤔 I’m looking for help with Outstanding Project ideas.
-- 📫 How to reach me: mohamanrais@gmail.com.
-- ⚡ Fun fact: I play ukulele and go to the gym very often.
-
-#### Top Technologies
-
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) [![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#) [![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#) [![Nodejs Badge](https://img.shields.io/badge/-Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](#) 
+[![Mail Badge](https://img.shields.io/badge/-Raïs-e74c3c?style=flat&labelColor=e74c3c&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCrdgiCFtOPlbaR882MSLJzQ) [![Linkedin Badge](https://img.shields.io/badge/-Raïs_Mohaman-0e76a8?style=flat&labelColor=0e76a8&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rais-mohaman/) 
 
 
-<br />
-<br />
+### 💻 What I currently Do
 
-<details>
-<summary>
-  More stuff about me
-</summary>
+- 🔭 I’m currently working on : 🚀**Deploying Hearify on AWS**🚀
+- 🤔 I’m looking for help finding open source projects my buddy Claude and AI could contribute to
+- ⚡ Fun fact: I suck at multitasking but I can probably hit more pull-ups than you 😉
 
-<br >
+#### 🛜 Top Technologies
 
-I love learning new things and putting them to practical use, and that's the main reason I thrive to complete at least one project every month!
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) [![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#) [![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#) [![Python Badge](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&labelColor=black&logo=python&logoColor=3776AB)](#)
 
-#### Coding Stats
+#### 🧑‍💻 Coding Stats
 
 <!--START_SECTION:waka-->
 
@@ -44,8 +29,4 @@ No activity tracked
 
 <!--END_SECTION:waka-->
 
-#### Github Stats
-
-![Mhm-Rs' github stats](https://github-readme-stats.vercel.app/api?username=mhm-rs&theme=tokyonight&hide=contribs,prs)
-
-</details>
+#### :octocat: Github Stats
