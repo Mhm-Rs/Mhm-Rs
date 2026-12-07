@@ -24,7 +24,11 @@ I'm Raïs, a Software Engineer. I spend most of my time working my 9-5, but some
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+SQL          43 mins               ██████████▓░░░░░░░░░░░░░░   43.22 %
+Docker       24 mins               ██████▒░░░░░░░░░░░░░░░░░░   25.04 %
+Java         12 mins               ███░░░░░░░░░░░░░░░░░░░░░░   12.10 %
+YAML         8 mins                ██▒░░░░░░░░░░░░░░░░░░░░░░   08.81 %
+TypeScript   5 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.72 %
 ```
 
 <!--END_SECTION:waka-->
