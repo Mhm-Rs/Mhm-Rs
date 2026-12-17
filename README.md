@@ -24,8 +24,7 @@ I'm Raïs, a Software Engineer. I spend most of my time working my 9-5, but some
 <!--START_SECTION:waka-->
 
 ```txt
-Java   0 secs                █████████████████▓░░░░░░░   70.85 %
-SQL    0 secs                ███████▒░░░░░░░░░░░░░░░░░   29.15 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
